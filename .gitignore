@@ -47,3 +47,5 @@ Makefile
 Makefile.in
 cscope.out
 tags
+build-*
+compile_commands.json
